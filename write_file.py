@@ -1,0 +1,5 @@
+file = open("sample_notes.txt", "w")
+file.write("DevOps Assignment: Python & Bash file handling\n ")
+file.write("This file was created and written using python open() and write() functions.\n")
+file.close()
+print("Content successfully written to sample_notes.txt")

@@ -1,0 +1,2 @@
+DevOps Assignment: Python & Bash file handling
+ This file was created and written using python open() and write() functions.
